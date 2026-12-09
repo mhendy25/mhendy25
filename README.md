@@ -1,7 +1,12 @@
-# 💫 About Me:
-👋  Hi, I’m @mohendy25. <br>🔎 I'm currently doing HCI research under [Professor Hongyi Wen](https://whongyi.github.io/). I also contributed to [Professor Margaret Minsky](https://shanghai.nyu.edu/academics/faculty/directory/margaret-minsky)'s research.<br>👀  I’m interested in Human-Computer Interaction, AI, and Software Development. <br>🌱 I’m currently studying Computer Science at NYU.<br>📫 email: mmh10013@nyu.edu
+# 👋 Hi, I am Mohamed
+ML researcher working on **model capability and safety**.
 
-![](https://komarev.com/ghpvc/?username=mohendy25) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhendy25/)
+- 🔬 Master's researcher in Machine Learning at **MBZUAI**, in the [SPOT AI Lab](https://nilslukas.github.io/group.html) with [Prof. Nils Lukas](https://nilslukas.github.io)
+- 🛡️ Previously: Applied Scientist Intern at **Amazon**, Research Engineer at the **UK AI Security Institute**
+- 📄 [Flattery in Motion](https://aclanthology.org/2026.acl-long.369/) (ACL 2026)
+- 🌐 [mhendy25.github.io](https://mhendy25.github.io) · 📫 hendy@nyu.edu
+
+[![Website](https://img.shields.io/badge/Website-mhendy25.github.io-2f5bd3)](https://mhendy25.github.io) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Tq4Fz4QAAAAJ&hl=en) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhendy25/)
 
 
 # 👨‍💻 Projects
