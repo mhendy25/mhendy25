@@ -6,7 +6,7 @@ ML researcher working on **model capability and safety**.
 - 📄 [Flattery in Motion](https://aclanthology.org/2026.acl-long.369/) (ACL 2026)
 - 🌐 [mhendy25.github.io](https://mhendy25.github.io) · 📫 hendy@nyu.edu
 
-[![Website](https://img.shields.io/badge/Website-mhendy25.github.io-2f5bd3)](https://mhendy25.github.io) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Tq4Fz4QAAAAJ&hl=en) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhendy25/)
+![](https://komarev.com/ghpvc/?username=mohendy25) [![Website](https://img.shields.io/badge/Website-mhendy25.github.io-2f5bd3)](https://mhendy25.github.io) [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Tq4Fz4QAAAAJ&hl=en) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhendy25/)
 
 
 # 👨‍💻 Projects
